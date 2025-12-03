@@ -1,0 +1,85 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:#e59a9a;
+
+}
+
+
+    
+.hidden-text{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 50%;
+    position: relative;
+    left: 5%;
+    font-size: 25px;
+    color:rgb(25, 58, 69);
+    text-shadow: 0 0 10px pink, 0 0 20px pink, 0 0 30px pink;
+    animation: blink 1.5s infinite alternate;
+    }
+    
+.container {
+    text-align: center;
+}
+a{
+    text-decoration: none;
+    color: brown;
+}
+.hidden-text {
+    display: none;
+    font-size: 30px;
+    margin-top: 20px;
+    color: #740909;
+    font-weight: bold;
+    text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #fff;
+}
+.cover {
+    background-color: rgb(255, 183, 195);
+    color: #fff;
+    padding: 20px;
+    cursor: pointer;
+    font-size: 24px;
+    border:none;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2); 
+}
+.cover:hover{
+    background-color: pink;
+
+}
+.balloon,.flower {
+    position: absolute;
+    width: 50px;
+    height: 70px;
+   
+    border-radius: 50%;
+    bottom: -100px;
+    opacity: 0.7;
+    animation: float 5s linear infinite;
+}
+.flower {
+    width: 60px;
+    height: 60px;
+    background-image: url('lotus1.png'); 
+    background-size: cover;
+}
+.balloon {
+    width: 60px;
+    height: 60px;
+    background-image: url('blue-balloon-png-image-2400.png'); 
+    background-size: cover;
+}
+@keyframes float {
+    0% {
+        transform: translateY(0);
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
